@@ -13,3 +13,4 @@ infra/terraform/terraform.tfstate*
 infra/terraform/ci_override.tf
 infra/sentinel/gate.hcl
 infra/sentinel/mocks/current-plan.sentinel
+infra/sentinel/.sentinel/

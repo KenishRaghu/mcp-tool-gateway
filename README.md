@@ -1,5 +1,9 @@
 # MCP Tool Gateway with Policy & Agent Evals
 
+[![ci](https://github.com/KenishRaghu/mcp-tool-gateway/actions/workflows/ci.yml/badge.svg)](https://github.com/KenishRaghu/mcp-tool-gateway/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/KenishRaghu/mcp-tool-gateway)](https://github.com/KenishRaghu/mcp-tool-gateway/releases)
+
 A Rust **MCP gateway** that authorizes every agent tool call with **Cedar** policies and **scoped credentials**. **Hermes** tool-calling agents are evaluated against it in **Harbor** for prompt injection and tool misuse, with every run traced through **OpenTelemetry**. The **Terraform** that deploys the gateway is gated by **HashiCorp Sentinel** before any production rollout.
 
 ```
@@ -175,3 +179,15 @@ make evals
 ```bash
 make gate
 ```
+
+## Roadmap
+
+See [ROADMAP.md](ROADMAP.md) for what's planned next: credential replay protection, SSRF hardening, an upstream MCP proxy mode, and broader evals. Release notes are in [CHANGELOG.md](CHANGELOG.md).
+
+## Contributing and security
+
+Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). To report a vulnerability, please follow [SECURITY.md](SECURITY.md) rather than opening a public issue.
+
+## License
+
+[MIT](LICENSE)
